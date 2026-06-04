@@ -18,6 +18,10 @@ const excelValeRoutes = require('./src/rutas/ExcelValeRutas');
 
 app.use('/api', excelValeRoutes);
 
+const excelProgramaRoutes = require('./src/rutas/ProgramasRutas');
+
+app.use('/api', excelProgramaRoutes);
+
 app.get('/', (req, res) => {
     res.json({
         ok: true,
